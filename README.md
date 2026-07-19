@@ -7,7 +7,7 @@ Software Developer | Building Full-Stack Web Applications
 I'm a self-taught software developer based in Annapolis, Maryland, with a passion for building modern web applications and solving real-world problems through code. I specialize in JavaScript, TypeScript, React, Next.js, and MongoDB, and I've built several full-stack projects ranging from AI-powered applications to real-time dashboards and SaaS platforms. I'm constantly learning new technologies and enjoy turning ideas into polished, user-focused products. My goal is to continue growing as a software engineer and contribute to building impactful software.
 
 * 🌍  I'm based in Annapolis, Maryland
-* ✉️  You can contact me at [addisonhagan917@gmail.com](mailto:addisonhagan917@gmail.com)
+* ✉️  You can contact me at [hello@addisonhagan.dev](mailto:hello@addisonhagan.dev)
 * 🧠  I'm currently learning Advanced Next.js and TypeScript
 * 👥  I'm looking to collaborate on Open-source projects, Startup ideas, and SaaS products
 * 💬  Ask me about Outside of coding, I enjoy PC building, gaming, and continuously learning new technologies. I'm always looking for opportunities to grow as a developer and connect with other people in tech.
