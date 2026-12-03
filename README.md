@@ -6,13 +6,13 @@ Software developer in Annapolis, Maryland. I build web apps with Next.js, React 
 
 ## Projects
 
-**[CodeCritic AI](https://github.com/AHagan24/CodeCritic-AI)** · [live demo](https://code-critic-ai-six.vercel.app)
+**[CodeCritic AI](https://github.com/AHagan24/CodeCritic-AI)** · [live demo](https://code-critic-ai-six.vercel.app)<br>
 Paste code into a Monaco editor and get back a 0–100 score, issues ranked by severity and a suggested rewrite. Reviews are saved to MongoDB so you can search them later. Next.js, OpenAI API.
 
-**[Incident Dashboard](https://github.com/AHagan24/incident-dashboard)** · [live demo](https://incident-dashboard-7jtt.onrender.com)
+**[Incident Dashboard](https://github.com/AHagan24/incident-dashboard)** · [live demo](https://incident-dashboard-7jtt.onrender.com)<br>
 Incident tracking where status changes show up on every open client through Socket.IO. Includes filtering, search and an archive. Next.js, MongoDB.
 
-**[Dev Events](https://github.com/AHagan24/dev-events)** · [live demo](https://eventdev-virid.vercel.app)
+**[Dev Events](https://github.com/AHagan24/dev-events)** · [live demo](https://eventdev-virid.vercel.app)<br>
 Event listings with registration, recommendations, Cloudinary image uploads and PostHog analytics. Next.js, MongoDB.
 
 ## Internship work
