@@ -1,59 +1,104 @@
-# Addison Hagan
+<div align="center">
+<img src="https://www.gitskins.com/readme-assets/resume-wave.svg" width="100%" alt="" />
+<h1>Addison Hagan</h1>
+<p><b>Software developer in Annapolis, Maryland</b></p>
+<p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=JavaScript%20%C2%B7%20TypeScript%20%C2%B7%20CSS%20%C2%B7%20HTML" alt="" /></a></p>
+<p><img src="https://img.shields.io/badge/Location-Maryland-4c1d95?style=flat&amp;labelColor=1e1b4b&amp;logo=googlemaps&amp;logoColor=white" alt="Location: Maryland" /></p>
+<p><a href="https://addisonhagan.dev/"><img src="https://img.shields.io/badge/Portfolio-Live-7c3aed?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio: Live" /></a>
+<a href="https://github.com/ahagan24"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
+<p><img src="https://komarev.com/ghpvc/?username=ahagan24&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/ahagan24?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/ahagan24?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
+</div>
 
-Software developer in Annapolis, Maryland. I build web apps with Next.js, React and TypeScript, and I'm open to frontend and full-stack roles.
+## About
 
-[Portfolio](https://addisonhagan.dev) · [LinkedIn](https://www.linkedin.com/in/addison-hagan-32583732a/) · [hello@addisonhagan.dev](mailto:hello@addisonhagan.dev)
+<table>
+<tbody>
+<tr><td align="left"><b>Based in</b></td><td align="left">Maryland</td></tr>
+<tr><td align="left"><b>Core stack</b></td><td align="left">JavaScript · TypeScript · CSS · HTML · Shell · Dockerfile</td></tr>
+<tr><td align="left"><b>On GitHub</b></td><td align="left">24 repositories · 0 stars · 434 contributions this year</td></tr>
+</tbody>
+</table>
 
-## Projects
+## Featured projects
 
-**[CodeCritic AI](https://github.com/AHagan24/CodeCritic-AI)** · [live demo](https://code-critic-ai-six.vercel.app)<br>
-Paste code into a Monaco editor and get back a 0–100 score, issues ranked by severity and a suggested rewrite. Reviews are saved to MongoDB so you can search them later. Next.js, OpenAI API.
+### <a href="https://github.com/AHagan24/addison-portfolio-v3">addison-portfolio-v3</a>
 
-**[Incident Dashboard](https://github.com/AHagan24/incident-dashboard)** · [live demo](https://incident-dashboard-7jtt.onrender.com)<br>
-Incident tracking where status changes show up on every open client through Socket.IO. Includes filtering, search and an archive. Next.js, MongoDB.
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://addisonhagan.dev/">addisonhagan.dev</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AHagan24/addison-portfolio-v3">addison-portfolio-v3</a></td></tr>
+</tbody>
+</table>
 
-**[Dev Events](https://github.com/AHagan24/dev-events)** · [live demo](https://eventdev-virid.vercel.app)<br>
-Event listings with registration, recommendations, Cloudinary image uploads and PostHog analytics. Next.js, MongoDB.
+### <a href="https://github.com/AHagan24/skinstric-ai-internship">skinstric-ai-internship</a>
 
-## Internship work
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://skinstric-ai-internship-one.vercel.app">skinstric-ai-internship-one.vercel.app</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AHagan24/skinstric-ai-internship">skinstric-ai-internship</a></td></tr>
+</tbody>
+</table>
 
-- [Skinstric AI](https://github.com/AHagan24/skinstric-ai-internship): frontend for an AI skincare analysis product, built from Figma designs through to deployment
-- [Summarist](https://github.com/AHagan24/Summarist-Internship): [live site](https://summarist-internship-pi.vercel.app)
-- [Ultraverse](https://github.com/AHagan24/addison-ultraverse-internship): NFT marketplace
+### <a href="https://github.com/AHagan24/CodeCritic-AI">CodeCritic-AI</a>
 
-## Working on now
+Production-style AI code review platform with structured analysis, scoring, and persistent review history
 
-[APEX](https://github.com/AHagan24/APEX), a motorsport-themed 3D portfolio with a customizable racing helmet, built on React Three Fiber and Three.js. It's still early.
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://code-critic-ai-six.vercel.app">code-critic-ai-six.vercel.app</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AHagan24/CodeCritic-AI">CodeCritic-AI</a></td></tr>
+</tbody>
+</table>
 
-## Tools I use
+### <a href="https://github.com/AHagan24/Summarist-Internship">Summarist-Internship</a>
 
-**Languages**
+<table>
+<tbody>
+<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
+<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
+<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://summarist-internship-pi.vercel.app">summarist-internship-pi.vercel.app</a></td></tr>
+<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AHagan24/Summarist-Internship">Summarist-Internship</a></td></tr>
+</tbody>
+</table>
 
-<p>
-  <img src="icons/typescript.png" width="64" alt="TypeScript" title="TypeScript" />
-  <img src="icons/javascript.png" width="64" alt="JavaScript" title="JavaScript" />
-  <img src="icons/html.png" width="64" alt="HTML" title="HTML" />
-  <img src="icons/css.png" width="64" alt="CSS" title="CSS" />
-  <img src="icons/lua.png" width="64" alt="Lua" title="Lua" />
-</p>
+## Skills
 
-**Frameworks**
+### Languages
 
-<p>
-  <img src="icons/react.png" width="64" alt="React" title="React" />
-  <img src="icons/nextjs.png" width="64" alt="Next.js" title="Next.js" />
-  <img src="icons/tailwind.png" width="64" alt="Tailwind CSS" title="Tailwind CSS" />
-  <img src="icons/nodejs.png" width="64" alt="Node.js" title="Node.js" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=javascript,typescript,bash&theme=dark&perline=12" alt="JavaScript, TypeScript, Shell" /></p>
 
-**Data & tools**
+### Frontend
 
-<p>
-  <img src="icons/mongodb.png" width="64" alt="MongoDB" title="MongoDB" />
-  <img src="icons/firebase.png" width="64" alt="Firebase" title="Firebase" />
-  <img src="icons/git.png" width="64" alt="Git" title="Git" />
-</p>
+<p><img src="https://skillicons.dev/icons?i=css,html&theme=dark&perline=12" alt="CSS, HTML" /></p>
 
-Also: Express, Framer Motion, GSAP, Vercel, Figma, Postman
+### Cloud, DevOps &amp; Tooling
 
-Away from code I'm usually building PCs or gaming.
+<p><img src="https://skillicons.dev/icons?i=docker&theme=dark&perline=12" alt="Dockerfile" /></p>
+
+## GitHub activity
+
+<table>
+<thead><tr><th align="right">Contributions (last year)</th><th align="right">Current streak</th><th align="right">Longest streak</th><th align="right">Stars</th><th align="right">Repositories</th></tr></thead>
+<tbody>
+<tr><td align="right">434</td><td align="right">0 days</td><td align="right">4 days</td><td align="right">0</td><td align="right">24</td></tr>
+</tbody>
+</table>
+
+<sub>Top languages</sub><br />
+<b>JavaScript</b> 55% &nbsp;·&nbsp; <b>TypeScript</b> 29% &nbsp;·&nbsp; <b>CSS</b> 10% &nbsp;·&nbsp; <b>HTML</b> 6%
+
+## Contact
+
+<a href="https://github.com/ahagan24">GitHub</a> &nbsp;·&nbsp; <a href="https://addisonhagan.dev/">Website</a>
+
+<img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
+
+<sub>Résumé README · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
