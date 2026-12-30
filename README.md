@@ -21,54 +21,6 @@
 </tbody>
 </table>
 
-## Featured projects
-
-### <a href="https://github.com/AHagan24/addison-portfolio-v3">addison-portfolio-v3</a>
-
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://addisonhagan.dev/">addisonhagan.dev</a></td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AHagan24/addison-portfolio-v3">addison-portfolio-v3</a></td></tr>
-</tbody>
-</table>
-
-### <a href="https://github.com/AHagan24/skinstric-ai-internship">skinstric-ai-internship</a>
-
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://skinstric-ai-internship-one.vercel.app">skinstric-ai-internship-one.vercel.app</a></td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AHagan24/skinstric-ai-internship">skinstric-ai-internship</a></td></tr>
-</tbody>
-</table>
-
-### <a href="https://github.com/AHagan24/CodeCritic-AI">CodeCritic-AI</a>
-
-Production-style AI code review platform with structured analysis, scoring, and persistent review history
-
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://code-critic-ai-six.vercel.app">code-critic-ai-six.vercel.app</a></td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AHagan24/CodeCritic-AI">CodeCritic-AI</a></td></tr>
-</tbody>
-</table>
-
-### <a href="https://github.com/AHagan24/Summarist-Internship">Summarist-Internship</a>
-
-<table>
-<tbody>
-<tr><td align="left"><b>Stack</b></td><td align="left">TypeScript</td></tr>
-<tr><td align="left"><b>Stars</b></td><td align="left">0</td></tr>
-<tr><td align="left"><b>Live</b></td><td align="left"><a href="https://summarist-internship-pi.vercel.app">summarist-internship-pi.vercel.app</a></td></tr>
-<tr><td align="left"><b>Repository</b></td><td align="left"><a href="https://github.com/AHagan24/Summarist-Internship">Summarist-Internship</a></td></tr>
-</tbody>
-</table>
-
 ## Skills
 
 ### Languages
