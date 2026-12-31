@@ -85,8 +85,6 @@ Associate of Arts — General Transfer Studies
 
 Expected Graduation: Spring 2027
 
-## GitHub Activity
-
 ## Contributions
 
 <div align="center">
