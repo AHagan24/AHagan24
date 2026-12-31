@@ -105,5 +105,5 @@ Expected Graduation: Spring 2027
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
 
 <div align="center">
-  <sub>Designed with assets from <a href="https://www.gitskins.com/">GitSkins</a></sub>
+  <sub>Built with love from Annapolis<sub>
 </div>
