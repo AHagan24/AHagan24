@@ -87,9 +87,11 @@ Expected Graduation: Spring 2027
 
 ## GitHub Activity
 
+## Contributions
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ahagan24&bg_color=0d1117&color=a78bfa&line=7c3aed&point=c4b5fd&area=true&hide_border=true" width="100%" alt="GitHub Activity Graph" />
+<img src="https://ghchart.rshah.org/8b5cf6/ahagan24" width="100%" alt="GitHub Contributions" />
 
 </div>
 
